@@ -1,4 +1,51 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+"Senior Backend Engineer - Go, AI Gateways & Security",Full-time,Bachelor's Degree,3 - 5 Years,"Dhaka, Bangladesh",Information Technology,2026-12-02,2027-03-09,"We're Hiring: Senior Backend Engineer – Go, AI Gateways & Security We are looking for an experienced Backend Engineer who is passionate about building secure, scalable backend systems and working with emerging AI technologies. This role is ideal for an engineer with strong Golang expertise, hands-on experience in cloud security, and a solid understanding of AI infrastructure and agent-based systems. Key Responsibilities.
+
+• Design and develop backend services and APIs using Golang.
+
+• Build AI gateway security and policy enforcement solutions integrated with Claude, Lite LLM, and Kong AI Gateway.
+
+• Develop secure authentication and authorization workflows for Model Context Protocol (MCP) gateways.
+
+• Implement OAuth 2. 0/2. 1, OIDC, and dynamic client registration.
+
+• Build AI-agent inventory and governance services using Amazon Bedrock and Bedrock Agent Core.
+
+• Develop LLM-powered tools for structured data extraction and automated evaluation.
+
+• Implement monitoring and observability using Open Telemetry.
+
+• Maintain high-quality code through automated testing, CI/CD, and system integration. Required Technical Skills
+
+• Strong proficiency in Golang (Go) and backend development.
+
+• 5+ years of overall software engineering experience.
+
+• At least 3 years of professional experience developing production-grade Go applications.
+
+• Experience with REST APIs, Node. js, reverse proxies, and webhooks.
+
+• Good knowledge of OAuth 2. 0/2. 1, OIDC, JWT, and API security.
+
+• Practical experience with AWS IAM, STS, S 3, KMS, and ECS/Fargate.
+
+• Familiarity with Terraform or Pulumi and Linux environments.
+
+• Experience with Mongo DB and Open Telemetry.
+
+• Practical knowledge of LLM APIs, AI agents, and output evaluation. Additional Advantages Candidates with experience in the following areas will have an added advantage:
+
+• Lite LLM or Kong AI Gateway.
+
+• MCP server or client development.
+
+• Amazon Bedrock Agent Core.
+
+• Azure AI Foundry or Google Vertex AI.
+
+• Network security, reverse proxies, or enterprise identity solutions. Educational Qualification Bachelor's degree in Computer Science, Electrical Engineering, or a related technical discipline.",http://www.shebatech.com.bd/careers,https://bd.linkedin.com/company/sheba-technologies-ltd,Sheba Technologies Limited,https://media.licdn.com/dms/image/v2/C510BAQGZj4PsgCRGiQ/company-logo_200_200/company-logo_200_200/0/1630625392749/sheba_technologies_ltd_logo?e=2147483647&v=beta&t=Bj8mtwWCQgo6Q5LncMyn-Skq_3GNSuy2YQxCemuJQqM,,,,http://www.shebatech.com.bd,,"Sheba Technologies Limited (STL) is part of the Sheba Group conglomerate which has been in Tech business for almost quarter of a century. We are always keen on listening to our customers and are constantly learning from their experiences while rendering Telecom and IT services. This has made us recognize the importance of evolving into the new ‘normal’ which is ‘Data is everything’. With this aspiration, STL is fully committed to bring world class technologically advanced Business Process Automation by delivering architecturally superior Software solution, Off-the-Shelf customizable Software, Digital Identity platform for Citizens, Smart City initiatives, Artificial Intelligence and Machine Learning to our esteemed clients who are also our long-term strategic partners.",https://bd.linkedin.com/jobs/view/senior-backend-engineer-go-ai-gateways-security-at-sheba-technologies-limited-4498968317,2027-03-09,"১৫০.০০ US$
+ -
+ ২০০.০০ US$"
 Product Manager – Mobile Applications,Full-time,Master's Degree,3 - 5 Years,"Dhaka, Dhaka, Bangladesh",Marketing & Communications,2026-09-14,2027-03-09,"Job Position: Product Manager – Mobile Applications Job Title: Product Manager – Mobile Applications Department: Digital Marketing Employment Type: Full-time Location: Dhaka Job Context: Mi ME is looking for a Product Manager to lead the development and performance of consumer-facing mobile applications and future digital initiatives across Android and i OS. This is a business-led product management role. The Product Manager will translate customer needs, business priorities, market insight, and data into product strategy, roadmaps, requirements, launches, and continuous improvement. The role carries responsibility for the product business case and P&L and requires close collaboration with UI and UX, Technology, Marketing, Finance, Operations, Customer Experience, Legal, and external partners. Key Responsibilities: Define and maintain the product vision, value proposition, business model, roadmap, and annual operating priorities for assigned products. Own the product business case and P&L, including revenue plan, budget, pricing, cost management, unit economics, forecasts, and performance against plan. Identify customer problems and growth opportunities through customer research, product analytics, market trends, competitor analysis, support feedback, and stakeholder input. Translate business and customer needs into clear PRDs, user stories, customer journeys, acceptance criteria, release goals, and measurable success metrics. Work closely with UI and UX designers on journey mapping, wireframes, prototypes, usability testing, interface quality, and a consistent experience across Android and i OS. Manage the product roadmap, backlog, prioritization, dependencies, risks, UAT, release readiness, launch, and post-launch optimization. Coordinate cross-functional teams across Technology, Design, Marketing, Commercial, Finance, Operations, Customer Experience, Legal, relevant specialists, and external vendors. Develop go-to-market plans with the relevant teams, covering product proposition, pricing, channels, campaigns, onboarding, customer communication, and partner readiness. Use dashboards, funnel analysis, cohorts, customer feedback, and practical experimentation to improve acquisition, activation, engagement, retention, conversion, and customer satisfaction. Ensure appropriate attention to product quality, performance, security, privacy, regulatory requirements, and customer trust, with support from relevant specialists. Educational Requirements: Bachelor’s degree from a recognized university in Business Administration, Computer Science, Engineering, Economics, Marketing, or another relevant discipline. MBA or a relevant professional certification will be considered an advantage. Experience Requirements: 4 to 7 years of relevant experience in Product Management, Digital Products, Digital Business, Technology, Telecom, Fintech, E-commerce, Media, Health Technology, Consulting, or a related field. Practical experience managing a digital product, mobile application, platform, or customer journey from discovery and requirement definition through launch and optimization. Experience working with cross-functional teams and managing product roadmaps, backlogs, priorities, dependencies, UAT, and releases. Required Skills and Competencies: Strong understanding of product strategy, product discovery, customer journey design, Agile delivery, and digital product lifecycle management. Commercial and financial capability, including business cases, budgets, pricing, revenue planning, cost management, unit economics, and product P&L management. Ability to work effectively with UI and UX designers and Technology teams and to translate customer needs into clear, feasible product requirements. Strong analytical and problem-solving capability, with practical understanding of dashboards, funnels, cohorts, customer behaviors, KPIs, and experimentation. Strong stakeholder management, communication, presentation, negotiation, and cross-functional coordination skills. Working knowledge of APIs, integrations, mobile platforms, digital payments, security, privacy, and technology dependencies. Coding expertise is not required. Familiarity with common product, analytics, prototyping, and collaboration tools. Experience with Mixpanel, Google Analytics, Firebase, Figma, Jira, or equivalent tools will be an advantage. Additional Requirements: Strong understanding of Bangladeshi consumers, digital behaviors, local payment methods, and mobile-first customer experiences. Fluency in Bangla and strong written and verbal communication skills in English. High ownership, customer focus, commercial judgment, attention to detail, and the ability to work through ambiguity. Deep expertise in every product domain or in software architecture is not required. The candidate must be able to work with specialists, ask the right questions, and remain accountable for product outcomes. Compensation & Benefits Festival Bonus: 2 Provident Fund Leave Fare Assistance Yearly Increment Health Insurance Life Insurance Mobile Bill Allowance Subsidized Lunch Facilities Gratuity Earned Leave Encashment Professional Development: Dynamic work environment, professional growth opportunities and a chance to be part of a team dedicated to excellence. Supportive and Learning-Based Work Environment: A positive and inclusive workplace culture that promotes collaboration and innovation.",info.mime@cg-bd.com,https://bd.linkedin.com/company/stardust-telecom-ltd,Stardust Telecom - Talent & Culture,https://media.licdn.com/dms/image/v2/D560BAQElRdOutzYwqA/company-logo_200_200/B56aB1haqYIwAE-/0/1788678089573/stardust_telecom_ltd_logo?e=2147483647&v=beta&t=cmiabYescRZvF6N9LEu3JTN5CHGhwFux6J1y_J-aAkA,Telecommunications,,,https://www.mimebd.com/,"7C1, Block-3, Bangabandhu Hi-Tech City, Kaliakair, Gazipur 1750, Gazipur","STARDUST Telecom Ltd. (a concern of 'Confidence Group') is a nationwide Internet Service Provider offering extremely fast and reliable internet connection to both households and corporates under the brand name 'MiME'.
 
 Our core philosophy is to reinforce the human connection, helping people share their lives' everyday experiences with others to celebrate them together.
