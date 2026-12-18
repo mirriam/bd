@@ -4445,3 +4445,96 @@ Idag består Kappahl-teamet av cirka 4 000 kollegor i nio länder, alla med olik
  
 
 Mer information på www.kappahl.se",https://bd.linkedin.com/jobs/view/global-merchandiser-denim-at-kappahl-group-4502920709,2027-03-18,,Global Merchandiser (Denim),"Kappahl Group – Bangladesh Production Office Are you passionate about denim and sustainable fashion? Kappahl Group is looking for a Global Merchandiser (Denim) to join our Bangladesh Production Office. This is an exciting opportunity to collaborate with local and international suppliers, fabric mills, cross-functional teams and our Head Office Assortment team, managing the entire merchandising process from product development to shipment. About The Opportunity In this role, you will contribute to implementing our supplier and market strategies, securing profitability, competitive prices, product quality, sustainability and efficient lead times. You will take ownership of the merchandising process while acting in accordance with Kappahl Group’s corporate values, culture, self-leadership principles and ethical guidelines. What You’ll Do Manage the end-to-end merchandising process, from sourcing, product development and quotation to production execution and shipment. Support the Global Merchandising Manager (GMM) in supplier sourcing, evaluation and product development in line with supplier and market strategies. Drive profitability through effective costing, price negotiations, consumption optimization and identification of key cost and value drivers. Monitor market trends, material prices and business developments to identify sourcing and product development opportunities. Conduct proactive risk assessments, identify technical challenges and provide effective solutions to secure quality and on-time delivery. Ensure timely approval of fit samples, counter samples, shade bands, washes and external testing samples. Evaluate supplier quotations and recommend suitable suppliers based on price, quality, capability, sustainability and lead time. Monitor order progress, communicate deviations promptly and establish corrective action plans with relevant stakeholders. Ensure production takes place in agreed manufacturing units and complies with established routines and requirements. Maintain effective collaboration and transparent communication with the Production Office, Head Office Assortment team, local and overseas suppliers, and fabric mills. Drive continuous improvement in cost efficiency, product quality, sustainability and lead time., Who We’re Looking For We are looking for a commercially driven, proactive and solution-oriented individual with strong denim expertise, business acumen and end-to-end merchandising capabilities. You should demonstrate self-leadership, adaptability, accountability and a collaborative mindset, with the ability to create value through effective stakeholder management. You identify with Kappahl Group’s core values: Inclusive, Courageous and Joyful. Must-have Qualifications Bachelor’s degree in Textile Engineering. 6–7 years of relevant denim merchandising experience across retail brands or buying offices and garment suppliers, including 3–4 years of supplier-side experience. In-depth knowledge of denim fabrics, garment construction, wash processes, garment overdyeing and product development. Strong commercial and analytical skills, including detailed knowledge of fabric consumption, fabric and trim prices, embellishment and washing costs, profit margins and price negotiations. Experience in sourcing fabrics and garments from local and international suppliers and fabric mills. Strong understanding of risk assessment, risk mitigation, problem-solving and production execution. Proficiency in Microsoft Excel, Word, Power Point and digital communication tools. Excellent written and verbal communication skills in both Bangla and English. Added advantages Experience in sustainable denim materials, washing technologies and production processes. Practical experience with Product Lifecycle Management (PLM) systems.",deep_careers_page,en,Kappahl Group – Bangladesh Production Office Are you passionate about denim and sustainable fashion? Kappahl Group is looking for a Global Merchandiser (Denim) to join our Bangladesh Production Office. This is an…
+8b091a06fa4db4f5,posted,2026-12-18T21:12:27.664568,24288,https://bangladesh.mimusjobs.com/job/full-stack-founding-engineer-react-node-js-python-cpaas-tele-54da297a23a7ad46/,Full Stack Founding Engineer (React & Node.js / Python) – CPaaS & Telecom Messaging Platform(Omnichannel),Full Time,Master's Degree,1 - 2 Years,"Dhaka, Bangladesh",Telecommunications Carriers,2026-12-18,2027-03-18,"Job Context We are seeking an innovative, product-minded Full Stack Engineer with 1 to 5 years of experience and a genuine telecom messaging background to join our core engineering team. This is not a generic web role: you will work directly on the systems that push high volumes of traffic through SMPP binds to carriers and aggregators, and that deliver messages across OTT channels such as Whats App Business API, Viber, and Telegram — as well as the React interfaces our customers use to configure, monitor, and troubleshoot that traffic. The ideal candidate has already shipped or operated an SMS gateway, messaging API, or channel integration in production, understands what breaks at scale (throughput ceilings, DLR mismatches, throttling, retries), and can carry a feature from carrier connection all the way to the customer-facing UI. Job Responsibilities.
+
+• Telecom Messaging Infrastructure: Build, operate, and tune high-throughput SMS gateway services over SMPP v 3. 4 — bind management (TX/RX/TRX), windowing, throttling, submit/deliver reconciliation, and routing across multiple carriers and aggregators.
+
+• Channel Integrations: Integrate and maintain OTT messaging channels including the Whats App Business (Cloud) API, Viber Business Messages, and the Telegram Bot API, covering webhooks, media handling, delivery/read receipts, and the template lifecycle on Whats App and Viber.
+
+• Throughput & Reliability: Sustain and improve TPS targets under load — back-pressure, queue depth management, idempotent retries, graceful degradation, and instrumentation of submit, delivery, and failure rates.
+
+• Frontend Development: Design and build highly responsive, intuitive web applications using React and Next. js with Type Script, ensuring clean state management and optimal client-side performance.
+
+• Backend Engineering: Develop and maintain scalable server-side architecture using Go or Python (Fast API).
+
+• Asynchronous Workflows: Manage high-volume background jobs and message queues using Redis/Valkey-backed job queues (such as asynq in Go).
+
+• Real-Time Communication: Implement real-time features such as live delivery status and event streaming using Web Sockets and event-driven patterns.
+
+• Database Management: Optimize schemas, handle complex data relations, and ensure data integrity using Postgre SQL under high write volume from message and DLR events.
+
+• AI-Assisted Engineering: Actively leverage modern AI tools (such as Claude, Codex, or Git Hub Copilot) to accelerate coding, debugging, and architectural planning.
+
+• Customer-Centric Execution: Partner with customers and product stakeholders to unpack user friction points, translating them into technical requirements and clean, functional UI features.
+
+• API Integration: Build and consume secure, low-latency RESTful APIs to connect the React frontend with backend communication services.
+
+• Code Quality: Write clean, testable code and participate in code reviews, testing, and deployment to keep the platform reliable and maintainable. Educational Requirements
+
+• Bachelor of Science (B. Sc.) degree, preferably in Computer Science and Engineering (CSE) or a closely related technical field. Experience Requirements
+
+• 1 to 5 years of professional experience in full stack software development.
+
+• Mandatory: Hands-on production experience with telecom messaging systems — building or operating an SMS gateway, working against SMPP, or integrating a business messaging channel API (Whats App Business API, Viber, Telegram, or equivalent). Additional Requirements
+
+• SMPP Depth: Practical familiarity with SMPP concepts — bind types, submit_sm and deliver_sm PDUs, delivery receipts, message concatenation and UDH, GSM 7-bit and UCS-2 encoding, and common error/throttling codes.
+
+• Messaging Channels: Working knowledge of at least one business messaging platform (Whats App Business API, Viber Business Messages, or the Telegram Bot API), including webhook handling and, on Whats App, template and 24-hour session-window rules.
+
+• Scale Awareness: Demonstrable understanding of what high throughput demands — queueing, rate limiting, connection pooling, and reconciling asynchronous delivery status at volume.
+
+• Core Stack: Strong proficiency in Go or Python on the backend, and in Type Script with React/Next. js and modern CSS/frontend tooling on the frontend.
+
+• Mandatory: Proficient experience using AI coding assistants (Claude, Codex, etc.) as a standard part of your development workflow.
+
+• Customer Collaboration: Proven ability to work closely with customers to understand behavioral requirements and transform real-world problems into clean, functional software.
+
+• Engineering Fundamentals: Solid grasp of relational databases, version control (Git), and modern web security practices.
+
+• Testing: Familiarity with automated testing and a habit of writing testable code.
+
+• Ownership: Strong problem-solving skills and a willingness to own features end to end. Preferred Qualifications (Nice to Have)
+
+• Gateway Software: Experience with Kannel, Jasmin, or comparable SMSC/gateway software, or having built an SMPP client or server from the protocol spec.
+
+• Carrier Operations: Exposure to aggregator and operator integrations, least-cost routing, sender ID / short code provisioning, or A 2 P registration and DND compliance.
+
+• Emerging Channels: Familiarity with RCS Business Messaging, or SMS firewall and anti-fraud filtering.
+
+• Voice Technologies: Familiarity with the SIP protocol, IP Telephony, Web RTC, or platforms such as Asterisk, Free SWITCH, or Kamailio.
+
+• Infrastructure: Working knowledge of deployment pipelines, Docker, Virtual Machines (VMs), or container orchestration with Kubernetes.
+
+• Node. js: Experience building backend services with Node. js.",https://www.digicloudcomm.com,https://www.linkedin.com/company/digicloudcomm,Digital Cloud Communications,https://media.licdn.com/dms/image/v2/D4D0BAQEMdZsNzwWnag/company-logo_200_200/B4DZ8fqMNDHEAE-/0/1782942582915/digicloudcomm_logo?e=2147483647&v=beta&t=FVKU-u6t6LQSXvFqw8iS2ISTvK3M6RPg3xRVOadd9gI,Telecommunications Carriers,2022,Privately Held,https://www.digicloudcomm.com/,,"Digital Cloud Communications (DCC) is a 2022-founded omnichannel CPaaS delivering secure, scalable SMS, Voice, Email, WhatsApp Business API, Viber, Telegram and AI chatbot solutions for authentication, notifications, support automation and personalized campaigns for enterprises, aggregators and operators via unified APIs and contact-centre tools.",https://bd.linkedin.com/jobs/view/full-stack-founding-engineer-react-node-js-python-%E2%80%93-cpaas-telecom-messaging-platform-omnichannel-at-digital-cloud-communications-4500762969,2027-03-18,"১৫০.০০ US$
+ -
+ ২০০.০০ US$",Full Stack Founding Engineer (React & Node.js / Python) – CPaaS & Telecom Messaging Platform(Omnichannel),"Job Context We are seeking an innovative, product-minded Full Stack Engineer with 1 to 5 years of experience and a genuine telecom messaging background to join our core engineering team. This is not a generic web role: you will work directly on the systems that push high volumes of traffic through SMPP binds to carriers and aggregators, and that deliver messages across OTT channels such as Whats App Business API, Viber, and Telegram — as well as the React interfaces our customers use to configure, monitor, and troubleshoot that traffic. The ideal candidate has already shipped or operated an SMS gateway, messaging API, or channel integration in production, understands what breaks at scale (throughput ceilings, DLR mismatches, throttling, retries), and can carry a feature from carrier connection all the way to the customer-facing UI. Job Responsibilities.
+• Telecom Messaging Infrastructure: Build, operate, and tune high-throughput SMS gateway services over SMPP v 3. 4 — bind management (TX/RX/TRX), windowing, throttling, submit/deliver reconciliation, and routing across multiple carriers and aggregators.
+• Channel Integrations: Integrate and maintain OTT messaging channels including the Whats App Business (Cloud) API, Viber Business Messages, and the Telegram Bot API, covering webhooks, media handling, delivery/read receipts, and the template lifecycle on Whats App and Viber.
+• Throughput & Reliability: Sustain and improve TPS targets under load — back-pressure, queue depth management, idempotent retries, graceful degradation, and instrumentation of submit, delivery, and failure rates.
+• Frontend Development: Design and build highly responsive, intuitive web applications using React and Next. js with Type Script, ensuring clean state management and optimal client-side performance.
+• Backend Engineering: Develop and maintain scalable server-side architecture using Go or Python (Fast API).
+• Asynchronous Workflows: Manage high-volume background jobs and message queues using Redis/Valkey-backed job queues (such as asynq in Go).
+• Real-Time Communication: Implement real-time features such as live delivery status and event streaming using Web Sockets and event-driven patterns.
+• Database Management: Optimize schemas, handle complex data relations, and ensure data integrity using Postgre SQL under high write volume from message and DLR events.
+• AI-Assisted Engineering: Actively leverage modern AI tools (such as Claude, Codex, or Git Hub Copilot) to accelerate coding, debugging, and architectural planning.
+• Customer-Centric Execution: Partner with customers and product stakeholders to unpack user friction points, translating them into technical requirements and clean, functional UI features.
+• API Integration: Build and consume secure, low-latency RESTful APIs to connect the React frontend with backend communication services.
+• Code Quality: Write clean, testable code and participate in code reviews, testing, and deployment to keep the platform reliable and maintainable. Educational Requirements
+• Bachelor of Science (B. Sc.) degree, preferably in Computer Science and Engineering (CSE) or a closely related technical field. Experience Requirements
+• 1 to 5 years of professional experience in full stack software development.
+• Mandatory: Hands-on production experience with telecom messaging systems — building or operating an SMS gateway, working against SMPP, or integrating a business messaging channel API (Whats App Business API, Viber, Telegram, or equivalent). Additional Requirements
+• SMPP Depth: Practical familiarity with SMPP concepts — bind types, submit_sm and deliver_sm PDUs, delivery receipts, message concatenation and UDH, GSM 7-bit and UCS-2 encoding, and common error/throttling codes.
+• Messaging Channels: Working knowledge of at least one business messaging platform (Whats App Business API, Viber Business Messages, or the Telegram Bot API), including webhook handling and, on Whats App, template and 24-hour session-window rules.
+• Scale Awareness: Demonstrable understanding of what high throughput demands — queueing, rate limiting, connection pooling, and reconciling asynchronous delivery status at volume.
+• Core Stack: Strong proficiency in Go or Python on the backend, and in Type Script with React/Next. js and modern CSS/frontend tooling on the frontend.
+• Mandatory: Proficient experience using AI coding assistants (Claude, Codex, etc.) as a standard part of your development workflow.
+• Customer Collaboration: Proven ability to work closely with customers to understand behavioral requirements and transform real-world problems into clean, functional software.
+• Engineering Fundamentals: Solid grasp of relational databases, version control (Git), and modern web security practices.
+• Testing: Familiarity with automated testing and a habit of writing testable code.
+• Ownership: Strong problem-solving skills and a willingness to own features end to end. Preferred Qualifications (Nice to Have)
+• Gateway Software: Experience with Kannel, Jasmin, or comparable SMSC/gateway software, or having built an SMPP client or server from the protocol spec.
+• Carrier Operations: Exposure to aggregator and operator integrations, least-cost routing, sender ID / short code provisioning, or A 2 P registration and DND compliance.
+• Emerging Channels: Familiarity with RCS Business Messaging, or SMS firewall and anti-fraud filtering.
+• Voice Technologies: Familiarity with the SIP protocol, IP Telephony, Web RTC, or platforms such as Asterisk, Free SWITCH, or Kamailio.
+• Infrastructure: Working knowledge of deployment pipelines, Docker, Virtual Machines (VMs), or container orchestration with Kubernetes.
+• Node. js: Experience building backend services with Node. js.",fallback_website,en,"Job Context We are seeking an innovative, product-minded Full Stack Engineer with 1 to 5 years of experience and a genuine telecom messaging background to join our core engineering team. This is not a generic web role…"
